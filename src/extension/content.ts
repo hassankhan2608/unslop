@@ -167,6 +167,7 @@ function handleFocusOut(event: FocusEvent): void {
     current = null;
     panel.hide();
     clearHighlights();
+    sendState(summarise(emptyAnalysis(), settings.enabled));
   }, BLUR_DELAY_MS);
 }
 
