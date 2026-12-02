@@ -2,6 +2,11 @@
 
 > Catch AI slop in anything you write. Local-first, no model, no network.
 
+[![CI](https://github.com/hassankhan2608/unslop/actions/workflows/ci.yml/badge.svg)](https://github.com/hassankhan2608/unslop/actions/workflows/ci.yml)
+
+**Status: beta.** The detector and UI are usable, but rules and surfaces may
+still change. Tagged builds are published as prereleases.
+
 unSlop is a Chrome extension that watches the text field you are editing, scores
 it for AI-writing tells, highlights what it finds, and offers deterministic
 rewrites. It is a small heuristic editor, not a chatbot: every rule is local,
@@ -34,6 +39,22 @@ bun run build
 
 Open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked**,
 and select the generated `dist/` directory. Reload the extension after a build.
+
+## Releases
+
+Because the project is in beta, `.github/workflows/release.yml` publishes
+GitHub releases as **prereleases**. Each release contains an
+`unslop-<tag>.zip` built from `dist/`; unzip it and load the directory unpacked.
+The workflow also runs typecheck, unit tests, the corpus check, and the build
+before publishing. To cut a beta release:
+
+```bash
+git tag v0.1.0-beta.1
+git push origin v0.1.0-beta.1
+```
+
+The tag must start with `v`. A maintainer can also run the **Release (beta)**
+workflow manually against an existing tag.
 
 ## Use
 
@@ -110,8 +131,7 @@ visual caret position may differ in heavily nested block markup.
   your browser account. Text is never written to storage.
 - Permissions are deliberately small: `storage` plus a content script on
   `<all_urls>` so the editor works where you type. There is no `host_permissions`
-  entry for network access; the content script runs on pages so the editor works
-  where you type.
+  entry for network access.
 - The popup and options pages are local extension pages; the build contains no
   remote code or inline scripts.
 
@@ -135,10 +155,12 @@ src/
     shared/             settings storage and message contracts
 tests/                  unit tests for core, text, and settings
 scripts/
+  bench.ts              repeatable detector benchmark
   build.ts              Bun.build + static copy + size budget
   corpus.ts             regenerate compact detector data from the corpus
   icons.ts              dependency-free PNG icon generator
   verify-extension.ts   Playwright smoke test with unpacked extension
+.github/workflows/       CI and beta release automation
 ```
 
 `src/core` has no DOM or Chrome APIs, which is why its tests run in milliseconds.
@@ -150,6 +172,7 @@ bun run check              # TypeScript, strict + noUncheckedIndexedAccess
 bun test                   # unit tests
 bun run build              # production bundle into dist/
 bun run dev                # rebuild on src/ changes
+bun run bench              # detector latency and issue counts
 bun run corpus:check       # detector data matches the source corpus
 bun run verify:extension   # build + Playwright smoke test
 ```
@@ -168,12 +191,12 @@ bun run verify:extension
 ## Performance
 
 Measured on the development machine (arm64 Linux, Bun 1.4.5) with a repeated
-slop-heavy sentence:
+slop-heavy sentence, averaged over 20 runs after 5 warmups (`bun run bench`):
 
 | Input | Time per analysis | Issues |
 |---|---:|---:|
-| 450 words / 3.1 KB | ~3.1 ms | 210 |
-| 7,500 words / 52 KB | ~52 ms | 3,500 |
+| 450 words / 2.5 KiB | ~3.8 ms | 97 |
+| 7,500 words / 42.1 KiB | ~63 ms | 1,571 |
 
 Analysis is debounced by 250 ms while typing, and the extension caps a single
 document at 50,000 characters. The production build is **80.2 KiB on disk**
@@ -213,6 +236,12 @@ build. Browser verification is limited to Chromium; no other engine is targeted.
 - [Grammarly](https://www.grammarly.com/) — cloud writing assistant.
 - [The Corpus of AI Clichés](https://github.com/AIStoryHub/AIStoryHub_LLM_Cliche_Corpus)
   — the MIT-licensed 758-entry corpus used here.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks, detector-rule guidance,
+commit format, and pull-request expectations. Keep the extension local-first: no
+runtime network calls, telemetry, or model APIs.
 
 ## License
 
