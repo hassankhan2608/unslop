@@ -1,0 +1,3350 @@
+[
+  {
+    "t": "delve",
+    "s": 99,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "tapestry",
+    "s": 97,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "it's important to note",
+    "s": 96,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "multifaceted",
+    "s": 95,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "landscape",
+    "s": 94,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "nuanced",
+    "s": 93,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "pivotal",
+    "s": 92,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "realm",
+    "s": 91,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "leverage",
+    "s": 90,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "underscore",
+    "s": 89,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "embark on a journey",
+    "s": 87,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "holistic approach",
+    "s": 86,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "it's worth noting",
+    "s": 84,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "streamline",
+    "s": 83,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "foster",
+    "s": 82,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "robust",
+    "s": 81,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "resonate",
+    "s": 80,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "elevate",
+    "s": 79,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "As an AI language model",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "As of my last knowledge update",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "certainly! here's",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I cannot fulfill this request",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I do not have access to real-time",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I don't have personal opinions",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I don't have the ability to",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I'd be happy to assist you with that",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I'm just an AI",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I'm sorry, but I cannot",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "please note that I am an AI",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "don't hesitate to reach out",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I hope this email finds you well",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I hope this message finds you well",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I hope you're doing well",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I trust this email finds you well",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I wanted to reach out",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I'm reaching out because",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "Agree?",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "And honestly? That's okay.",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "Here's why that matters:",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "I'll say it louder for the people in the back",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "Let that sink in",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "Let's dive in 🧵",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "Read that again",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "Thoughts?",
+    "s": 75,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "a growing body of research",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "has garnered significant attention",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "paving the way for",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "sheds light on",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "a gateway to",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "at the forefront of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "bring to the table",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in a nutshell",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "low-hanging fruit",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "move the needle",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "take it to the next level",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "think outside the box",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "thought leader",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "when all is said and done",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "a key takeaway is",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "food for thought",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "last but not least",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "let's unpack",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "speaks volumes",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "this highlights the fact that",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "this underscores the importance of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "to put it simply",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "Absolutely!",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "As we move forward",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "At the end of the day",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "Certainly!",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "Feel free to reach out",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "Great question!",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "I hope this helps! Let me know if you have any questions",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "I'd be happy to help",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "Imagine a world where",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "In conclusion",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "Let me break this down for you",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "Only time will tell",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "Picture this:",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "That's a really interesting point.",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "The key takeaway here is",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "The possibilities are endless",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "To sum up",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "Ultimately the choice is yours",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "You raise a valid concern.",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "it depends on various factors",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "there are several considerations",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "this is a complex topic with no single answer",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "a testament to",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "actionable insights",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "best practices",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "best-in-class",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "bridging the gap between",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "built for tomorrow",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "crafted with precision",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "designed to enhance",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "drive innovation",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "driven by innovation",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "empowering the next generation",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "end-to-end",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "engineered for excellence",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "fueled by passion",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "game changer",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "harness the power of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "inflection point",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "next-generation",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "paradigm shift",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "pushing the boundaries of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "redefining what's possible",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "revolutionizing the way we",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "scalable solution",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "seamlessly integrated",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "shaping the future",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "take a deep dive into",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "the intersection of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "unleash your potential",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "unlock the power of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "unlock the secrets",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "where innovation meets",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "boundless",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "bustling",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "captivating",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "commendable",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "comprehensive",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "cutting-edge",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "daunting",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "ever-changing",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "ever-evolving",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "expansive",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "fast-paced",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "futuristic",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "game-changing",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "groundbreaking",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "holistic",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "immersive",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "innovative",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "integral",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "intricate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "intrinsic",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "iterative",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "limitless",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "meticulous",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "monumental",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "next-level",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "profound",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "quintessential",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "renowned",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "resilient",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "revolutionary",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "scalable",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "seamless",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "state-of-the-art",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "timeless",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "transformative",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "unparalleled",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "unprecedented",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "vibrant",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "visionary",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "world-class",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "beacon",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "confluence",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "continuum",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "cornerstone",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "crucible",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "ecosystem",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "fabric",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "facet",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "frontier",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "impetus",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "interplay",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "kaleidoscope",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "labyrinth",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "modality",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "mosaic",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "nexus",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "paradigm",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "symphony",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "synergy",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "testament",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "touchpoint",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "treasure trove",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "accentuate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "anchor",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "augment",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "boast",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "bolster",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "catalyze",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "champion",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "consolidate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "cultivate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "curate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "dive into",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "elucidate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "embark",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "encompass",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "enhance",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "enrich",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "evoke",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "exemplify",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "facilitate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "galvanize",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "garner",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "harmonize",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "harness",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "highlight",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "ignite",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "illuminate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "immerse",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "infuse",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "manifest",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "mitigate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "navigate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "pave the way",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "propagate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "reframe",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "reimagine",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "reinforce",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "revolutionize",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "showcase",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "spearhead",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "synthesize",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "transcend",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "transform",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "underpin",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "unlock",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "unveil",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "utilize",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "cements its status",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "continues to captivate",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "contributes to the broader",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "highlights the importance of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "holds the distinction of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "is a testament to",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "leaves a lasting impact",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "marks a significant shift",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "marks a turning point",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "plays a crucial role",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "plays a pivotal role",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "plays a significant role",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "plays a vital role",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "reflects a broader",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "represents a paradigm shift",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "serves as a reminder",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "serves as a testament",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "sets the stage for",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "solidifies its position as",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "stands as a testament to",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "underscores its importance",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "underscores the need for",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "as we've seen",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "at its core",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "from a broader perspective",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "here's the thing",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in essence",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in light of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in the realm of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in this context",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "it is important to understand",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "it should be noted",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "needless to say",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "on the other hand",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "that being said",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "when it comes to",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "with that in mind",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "a feast for the senses",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "breathtaking",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "charming",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "deeply rooted",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "enduring legacy",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "hidden gem",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "lasting legacy",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "leaves a lasting impression",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "must-see",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "must-visit",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "nestled",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "picturesque",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "profound heritage",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "rich cultural heritage",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "rich history",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "rich tapestry",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "steadfast dedication",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "stunning natural beauty",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "vibrant culture",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "as businesses navigate the evolving",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "as the world becomes increasingly",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in an age of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in an ever-changing landscape",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in an ever-evolving world",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in the era of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in the modern era",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in today's competitive environment",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in today's digital age",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in today's fast-paced world",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in today's rapidly evolving landscape",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "more than ever before",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "now more than ever",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "with the rise of",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "always consult a professional",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "I cannot provide",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "It's important to remember that",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "as per our conversation",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "at your earliest convenience",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "just following up",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "looking forward to hearing from you",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "per my last email",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "thank you for reaching out",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "Hot take:",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "Let's normalize",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "Plot twist:",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "The result?",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "This is everything",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "Unpopular opinion:",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "a wide range of",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "further research is needed",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "in recent years",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "it is worth mentioning",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "remains to be seen",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "the present study",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "to the best of our knowledge",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "boil the ocean",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "circle back",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "double down on",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "hit the ground running",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "on the same page",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "signal vs noise",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "the bottom line is",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "touch base",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "first and foremost",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "in addition",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "more importantly",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "moving forward",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "on a larger scale",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "simply put",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "the reality is",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "when you zoom out",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "arguably",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "broadly speaking",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "generally speaking",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "in many cases",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "it could be argued",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "it's worth mentioning",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "results may vary",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "to some extent",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "while this may vary",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "adaptive",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "compelling",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "crucial",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "dynamic",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "enduring",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "essential",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "keen",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "rapidly",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "vital",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "catalyst",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "construct",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "discourse",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "domain",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "ethos",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "framework",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "horizon",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "iteration",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "matrix",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "mechanism",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "narrative",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "schema",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "spectrum",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "trajectory",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "advocate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "aggregate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "align",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "amplify",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "benchmark",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "bridge",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "calibrate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "differentiate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "distill",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "elaborate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "empower",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "enable",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "evaluate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "evolve",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "formulate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "mediate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "orchestrate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "reconcile",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "additionally",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "alternatively",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "consequently",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "essentially",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "firstly",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "furthermore",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "importantly",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "indeed",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "moreover",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "nonetheless",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "notably",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "similarly",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "playbook",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "at the same time",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "in other words",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "tends to",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "findings",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "potential",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "blend",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "discern",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "emulate",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "interpret",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "ponder",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "scaffold",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "watershed moment",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "valuable insights",
+    "s": 78,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "diverse array",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "focal point",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "left an indelible mark",
+    "s": 82,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "in the heart of",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "unwavering commitment",
+    "s": 80,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "active social media presence",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "independent coverage",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "coverage in local and national media outlets",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "whilst",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "In summary",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "Regenerate response",
+    "s": 95,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "Would you like me to…?",
+    "s": 88,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "Of course!",
+    "s": 30,
+    "c": "channel_and_assistant",
+    "k": "yellow"
+  },
+  {
+    "t": "\"Here is a...\" deliverable opener",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "comprehend",
+    "s": 62,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "intricacies",
+    "s": 78,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "surpass",
+    "s": 60,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "advancements",
+    "s": 58,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "emphasize",
+    "s": 55,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "noteworthy",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "laudable",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "cogent",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "admirable",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "prevalent",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "proactive",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "markedly",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "synergistically",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "necessitate",
+    "s": 60,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "reliance",
+    "s": 55,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "generalizability",
+    "s": 54,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "burgeoning",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "amidst",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "akin",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "delineate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "encapsulate",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "grapple",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "pinpoint",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "poised",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "scrutinize",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "uncharted",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "unravel",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "pioneering",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "interconnectedness",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "juxtapose",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "revitalize",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "firsthand",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "personalize",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "introspective",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "inquiry",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "swiftly",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "Based on the provided text",
+    "s": 50,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  },
+  {
+    "t": "\"Below is...\" deliverable opener",
+    "s": 30,
+    "c": "channel_and_assistant",
+    "k": "yellow"
+  },
+  {
+    "t": "a stark reminder",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "open new avenues",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "a nuanced understanding",
+    "s": 65,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "notable figures",
+    "s": 55,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "aims to",
+    "s": 45,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "supercharge",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "buckle up",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "Here's the kicker",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "myriad",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "plethora",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "countless",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "win-win",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "best of both worlds",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "Without further ado",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "It's no secret that",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "stay ahead of the curve",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "future-proof",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "forward-thinking",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "rest assured",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "There you have it",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "drive meaningful impact",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "leading the charge",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "as technology continues to evolve",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "Here's what you need to know",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "Let's face it",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "Thrilled to announce",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "Here's the truth:",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "Real talk",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "That's only half the story",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "demystify",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "But here's where it gets interesting",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "What does this mean for you?",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "should you have any questions",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "does the heavy lifting",
+    "s": 30,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "voice barely above a whisper",
+    "s": 92,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "let out a breath she didn't know she was holding",
+    "s": 72,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "heart pounding in her chest",
+    "s": 70,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "her breath caught in her throat",
+    "s": 72,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "a shiver ran down her spine",
+    "s": 72,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "heart hammered against her ribs",
+    "s": 72,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "heart skipped a beat",
+    "s": 45,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "brow furrowed in concentration",
+    "s": 70,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "a smile playing on her lips",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "eyes widened in surprise",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "eyes wide with wonder",
+    "s": 62,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "his eyes never leaving hers",
+    "s": 66,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "took a deep breath",
+    "s": 40,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "steeling herself",
+    "s": 60,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "knuckles whitened",
+    "s": 45,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "taken aback",
+    "s": 40,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "with bated breath",
+    "s": 60,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "unshed tears",
+    "s": 65,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "ministrations",
+    "s": 70,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "piercing blue eyes",
+    "s": 60,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "sagely",
+    "s": 60,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "quizzically",
+    "s": 60,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "couldn't help but",
+    "s": 70,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "couldn't shake the feeling",
+    "s": 72,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "a flicker of something akin to",
+    "s": 85,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "a growing sense of unease",
+    "s": 72,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "renewed sense of purpose",
+    "s": 80,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "for the first time in a long time",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "felt like an eternity",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "something shifted between them",
+    "s": 45,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "maybe, just maybe",
+    "s": 70,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "mind racing with possibilities",
+    "s": 70,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "the air was thick with",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "casting long shadows",
+    "s": 75,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "casting a warm glow",
+    "s": 70,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "the sun dipped below the horizon",
+    "s": 82,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "painting the sky in hues of",
+    "s": 82,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "dust motes danced in the sunlight",
+    "s": 85,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "dimly lit room",
+    "s": 45,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "intricately carved",
+    "s": 62,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "ethereal glow",
+    "s": 70,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "palpable",
+    "s": 65,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "smell of ozone",
+    "s": 45,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "the words hung in the air",
+    "s": 70,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "the room fell silent",
+    "s": 45,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "the door creaked open",
+    "s": 40,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "spread like wildfire",
+    "s": 45,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "a figure emerged from the shadows",
+    "s": 72,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "wafted",
+    "s": 45,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "cobblestone streets",
+    "s": 45,
+    "c": "words_and_phrases",
+    "k": "yellow"
+  },
+  {
+    "t": "unbeknownst to",
+    "s": 62,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "said gently",
+    "s": 55,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "said quietly",
+    "s": 55,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "genuinely",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "I feel like",
+    "s": 50,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "Sympathy-check dialogue crutch (\"Are you okay?\")",
+    "s": 55,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "Therapy-speak reassurance (\"I understand how you feel\")",
+    "s": 65,
+    "c": "words_and_phrases",
+    "k": "red"
+  },
+  {
+    "t": "Chatbot citation markup leak (citeturn/oai_citation/grok_card)",
+    "s": 95,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "AI self-disclosure & cutoff-date hedge (\"as of my last update\", \"I don't have access to real-time data\")",
+    "s": 85,
+    "c": "channel_and_assistant",
+    "k": "red"
+  },
+  {
+    "t": "Hedge-stacked prediction (\"could potentially\", \"might eventually\")",
+    "s": 55,
+    "c": "words_and_phrases",
+    "k": "orange"
+  },
+  {
+    "t": "Social endorsement / CTA closer (\"thank me later\", \"bookmark this\", \"don't sleep on this\")",
+    "s": 62,
+    "c": "channel_and_assistant",
+    "k": "orange"
+  }
+]
