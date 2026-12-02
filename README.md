@@ -45,8 +45,8 @@ and select the generated `dist/` directory. Reload the extension after a build.
 Because the project is in beta, `.github/workflows/release.yml` publishes
 GitHub releases as **prereleases**. Each release contains an
 `unslop-<tag>.zip` built from `dist/`; unzip it and load the directory unpacked.
-The workflow also runs typecheck, unit tests, the corpus check, and the build
-before publishing. To cut a beta release:
+The workflow also runs typecheck, unit tests, the corpus check, the build, and
+the Playwright browser smoke test before publishing. To cut a beta release:
 
 ```bash
 git tag v0.1.0-beta.1
@@ -213,7 +213,8 @@ bun run verify:extension  PASS (textarea + contentEditable, keyboard, popup, opt
 ```
 
 The screenshot above is produced by the smoke test against the real unpacked
-build. Browser verification is limited to Chromium; no other engine is targeted.
+build. CI runs the same smoke test on every push, pull request, and release.
+Browser verification is limited to Chromium; no other engine is targeted.
 
 ## Limitations
 

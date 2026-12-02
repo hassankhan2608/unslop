@@ -23,6 +23,7 @@ env:
 jobs:
   release:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
         with:
@@ -45,6 +46,10 @@ jobs:
       - run: bun test
       - run: bun run corpus:check
       - run: bun run build
+      - name: Install Playwright Chromium
+        run: bunx playwright install --with-deps chromium
+      - name: Browser smoke test
+        run: bun run verify:extension
 
       - name: Package extension
         run: |
