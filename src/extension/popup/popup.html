@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>unSlop</title>
+    <link rel="stylesheet" href="ui.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="brand">
+        <div class="mark" aria-hidden="true">u</div>
+        <div class="brand-text">
+          <h1>unSlop</h1>
+          <p>AI slop, caught locally.</p>
+        </div>
+        <label class="switch" title="Enable unSlop">
+          <input id="enabled" type="checkbox" />
+          <span class="sr-only">Enable unSlop</span>
+        </label>
+      </header>
+
+      <section class="score-card" aria-live="polite">
+        <div class="dial" id="dial">
+          <span id="score">–</span>
+          <small>/100</small>
+        </div>
+        <div class="score-copy">
+          <p id="summary">Focus a text field to scan it.</p>
+          <p id="words" class="muted"></p>
+        </div>
+      </section>
+
+      <section id="issues" hidden>
+        <h2>Top issues</h2>
+        <ul id="issue-list"></ul>
+      </section>
+
+      <footer>
+        <button id="options" class="btn ghost" type="button">Settings</button>
+        <span class="muted">No network. No accounts.</span>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

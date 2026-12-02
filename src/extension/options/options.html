@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>unSlop settings</title>
+    <link rel="stylesheet" href="ui.css" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="options">
+      <header class="hero">
+        <div class="mark" aria-hidden="true">u</div>
+        <div>
+          <h1>unSlop</h1>
+          <p class="muted">
+            A local, deterministic editor for AI-writing tells. No model, no
+            network, no accounts.
+          </p>
+        </div>
+      </header>
+
+      <form id="settings-form">
+        <section class="card">
+          <h2>Detection</h2>
+          <label class="row">
+            <span>
+              <strong>Enable unSlop</strong>
+              <small class="muted">Scan focused text fields automatically.</small>
+            </span>
+            <input id="enabled" type="checkbox" />
+          </label>
+
+          <label class="field">
+            <span>Minimum severity</span>
+            <select id="minSeverity">
+              <option value="strong">Strong tells only</option>
+              <option value="moderate">Moderate and above</option>
+              <option value="context">Everything, including context-only</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Context-only repeats before flagging</span>
+            <input id="threshold" type="number" min="1" max="10" step="1" />
+          </label>
+
+          <label class="row">
+            <span>
+              <strong>Formatting tells</strong>
+              <small class="muted">Em-dash overuse and similar layout habits.</small>
+            </span>
+            <input id="formatting" type="checkbox" />
+          </label>
+        </section>
+
+
+        <section class="card">
+          <h2>Ignored rules</h2>
+          <p class="muted">
+            Rules you dismissed from the field panel. They stay suppressed on
+            every site.
+          </p>
+          <ul id="ignored" class="ignored"></ul>
+          <button id="clearIgnored" class="btn ghost" type="button">
+            Clear ignored rules
+          </button>
+        </section>
+
+        <section class="card">
+          <h2>Custom words</h2>
+          <p class="muted">
+            Words or phrases that are normal in your writing. One per line.
+            Matching is case-insensitive.
+          </p>
+          <textarea id="customWords" rows="6" spellcheck="false"></textarea>
+        </section>
+
+        <footer class="actions">
+          <button class="btn primary" type="submit">Save changes</button>
+          <button id="reset" class="btn ghost" type="button">
+            Reset to defaults
+          </button>
+          <span id="status" class="status" role="status"></span>
+        </footer>
+      </form>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
