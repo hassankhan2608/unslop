@@ -3,6 +3,7 @@
   "name": "unSlop",
   "short_name": "unSlop",
   "version": "0.1.0",
+  "version_name": "0.1.0 beta",
   "description": "Catch AI slop in anything you write. Local-first, private, and fast.",
   "minimum_chrome_version": "105",
   "icons": {

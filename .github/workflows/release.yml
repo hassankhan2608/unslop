@@ -1,0 +1,67 @@
+name: Release (beta)
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag to release
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+env:
+  RELEASE_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref }}
+          fetch-depth: 0
+
+      - name: Validate release tag
+        run: |
+          if ! printf '%s' "$RELEASE_TAG" | grep -Eq '^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$'; then
+            echo "Release tag must look like v1.2.3 or v1.2.3-beta.1" >&2
+            exit 1
+          fi
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+
+      - run: bun install --frozen-lockfile
+      - run: bun run check
+      - run: bun test
+      - run: bun run corpus:check
+      - run: bun run build
+
+      - name: Package extension
+        run: |
+          cd dist
+          zip -r "../unslop-${RELEASE_TAG}.zip" .
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unslop-${{ env.RELEASE_TAG }}
+          path: unslop-${{ env.RELEASE_TAG }}.zip
+          if-no-files-found: error
+
+      # The project is in beta; publish prereleases until the UI and rules
+      # stabilize. Remove `prerelease` when cutting a stable release.
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.RELEASE_TAG }}
+          files: unslop-${{ env.RELEASE_TAG }}.zip
+          prerelease: true
+          generate_release_notes: true
